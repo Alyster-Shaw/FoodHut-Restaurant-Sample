@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img\logo_img\FoodHut logo.png">
+
+    <title>Food Hut - Restaurant</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-poppins flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white/70 backdrop-blur-md fixed w-full z-50 top-0 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="#home" class="nav-link text-2xl font-playfair font-bold text-red-600 tracking-wider"><img
+                            src="img\logo_img\FoodHut logo.png" alt="FoodHut Restaurant" style="width: 120px;"></a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-600 hover:text-red-600 font-medium transition">Home</a>
+                    <a href="#menu" class="nav-link text-gray-600 hover:text-red-600 font-medium transition">Menu</a>
+                    <a href="#gallery"
+                        class="nav-link text-gray-600 hover:text-red-600 font-medium transition">Gallery</a>
+                    <a href="#contact"
+                        class="nav-link text-gray-600 hover:text-red-600 font-medium transition">Contact</a>
+                    <a href="#admin" class="nav-link text-gray-600 hover:text-red-600 font-medium transition">Admin</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-red-600 focus:outline-none p-2">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white shadow-xl border-t absolute w-full left-0 transition-all duration-300 origin-top">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home"
+                    class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-md">Home</a>
+                <a href="#menu"
+                    class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-md">Menu</a>
+                <a href="#gallery"
+                    class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-md">Gallery</a>
+                <a href="#contact"
+                    class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-md">Contact</a>
+                <a href="#admin"
+                    class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-md">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content App Injector -->
+    <main id="app" class="pt-20 flex-grow"></main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div>
+                <h3 class="text-3xl font-playfair font-bold text-red-500 mb-4">Food Hut</h3>
+                <p class="text-gray-400 leading-relaxed">Delicious food delivered to your soul. Experience the best
+                    taste in town with our master chefs and premium quality ingredients.</p>
+                <br>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4 tracking-wider uppercase text-gray-200">Quick Links</h4>
+                <ul class="space-y-3">
+                    <li><a href="#home" class="nav-link text-gray-400 hover:text-white transition">Home</a></li>
+                    <li><a href="#menu" class="nav-link text-gray-400 hover:text-white transition">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link text-gray-400 hover:text-white transition">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link text-gray-400 hover:text-white transition">Contact</a></li>
+                    <li><a href="privacy_policy.html" target="_blank"
+                            class="nav-link text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="term&cond.html" target="_blank"
+                            class="nav-link text-gray-400 hover:text-white transition">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4 tracking-wider uppercase text-gray-200">Contact Info</h4>
+                <p class="text-gray-400 mb-2"><i class="fas fa-map-marker-alt" style="color: #e65100;"></i><strong
+                        class="text-white"> Address:</strong> Ghazi Kot Township Opposite Galini Mart Mansehra, Pakistan
+                </p>
+                <p class="text-gray-400 mb-2"><i class="fas fa-phone" style="color: #e65100;"></i><strong
+                        class="text-white"> Phone:</strong> (0997) 391687, (0997) 391688</p>
+                <p class="text-gray-400"><i class="fas fa-envelope" style="color: #e65100;"></i><strong
+                        class="text-white"> Email:</strong> kashitirmizi@hotmail.com</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 font-heading text-lg tracking-wide">Opening Hours</h4>
+                <ul class="space-y-3 text-sm text-gray-400 font-medium">
+                    <li class="flex justify-between border-b border-gray-800 pb-2"><span>Mon - Fri</span> <span
+                            class="text-white">10:00 AM - 11:00 PM</span></li>
+                    <li class="flex justify-between border-b border-gray-800 pb-2"><span>Saturday</span> <span
+                            class="text-white">10:00 AM - 12:00 AM</span></li>
+                    <li class="flex justify-between border-b border-gray-800 pb-2"><span>Sunday</span> <span
+                            class="text-white">11:00 AM - 12:00 AM</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-gray-500 mt-10 pt-8 border-t border-gray-800 text-sm">
+            &copy; 2026 Food Hut. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[100] bg-black/95 hidden flex justify-center items-center opacity-0 transition-opacity duration-300">
+        <button id="lightbox-close"
+            class="absolute top-6 right-6 text-white text-5xl hover:text-red-500 transition-colors">&times;</button>
+        <img id="lightbox-img" src=""
+            class="max-h-[85vh] max-w-[90vw] object-contain rounded shadow-2xl scale-95 transition-transform duration-300">
+    </div>
+
+    <!-- Core Logic Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
